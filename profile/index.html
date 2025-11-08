@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="User profile showing posts, followers, and following on SocialApp.">
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <title>Profile | SocialApp</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="min-h-screen flex flex-col bg-slate-900 text-gray-100">
+  <header class="bg-slate-800 text-white p-4 flex justify-between items-center shadow">
+    <h1 class="text-xl font-semibold">SocialApp</h1>
+    <nav>
+      <ul class="flex space-x-4">
+        <li><a href="../index.html" class="hover:text-blue-400">Auth</a></li>
+        <li><a href="../feed/index.html" class="hover:text-blue-400">Feed</a></li>
+        <li><a href="./index.html" class="text-blue-400 font-semibold underline">Profile</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-grow p-6 space-y-8">
+    <section class="max-w-3xl mx-auto text-center mb-8">
+      <img src="../assets/user1.webp" alt="Profile photo of user" class="w-24 h-24 rounded-full mx-auto mb-3 shadow-lg border-2 border-blue-400 object-cover" />
+      <h2 class="text-2xl font-semibold mb-1">@user</h2>
+      <div class="flex justify-center gap-6 mb-4 text-gray-400">
+        <span>Followers: 120</span>
+        <span>Following: 80</span>
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600 transition font-medium shadow-md">Follow</button>
+      </div>
+    </section>
+
+    <section class="max-w-3xl mx-auto grid gap-6 sm:grid-cols-2">
+      <article class="bg-slate-800 p-4 rounded-xl shadow border border-slate-700">
+        <img src="../assets/enjoy-weekend.webp" alt="Post photo by user" class="rounded mb-2" />
+        <p class="text-gray-300">Enjoying my weekend adventure!</p>
+      </article>
+
+      <article class="bg-slate-800 p-4 rounded-xl shadow border border-slate-700">
+        <img src="../assets/city-view.webp" alt="City view by user" class="rounded mb-2" />
+        <p class="text-gray-300">Captured this amazing city view today.</p>
+      </article>
+
+      <article class="bg-slate-800 p-4 rounded-xl shadow border border-slate-700">
+        <img src="../assets/mountain-view.webp" alt="Mountain view" class="rounded mb-2" />
+        <p class="text-gray-300">Reached new heights today!</p>
+      </article>
+
+      <article class="bg-slate-800 p-4 rounded-xl shadow border border-slate-700">
+        <img src="../assets/sunset-view.webp" alt="Sunset image" class="rounded mb-2" />
+        <p class="text-gray-300">Nothing beats a calm sunset by the sea.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="bg-slate-800 text-gray-300 text-center py-2 mt-auto fixed bottom-0 w-full">
+    <p class="text-sm">&copy; 2025 SocialApp</p>
+  </footer>
+</body>
+</html>
