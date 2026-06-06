@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="User feed showing posts and new post form on SocialApp.">
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <title>Home Page Feed</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="min-h-screen flex flex-col bg-slate-900 text-gray-100">
+  <header class="bg-slate-800 text-white p-4 flex justify-between items-center shadow">
+    <h1 class="text-xl font-semibold">SocialApp</h1>
+    <nav>
+      <ul class="flex space-x-4">
+        <li><a href="../index.html" class="hover:text-blue-400">Auth</a></li>
+        <li><a href="./index.html" class="text-blue-400 font-semibold underline">Feed</a></li>
+        <li><a href="../profile/index.html" class="hover:text-blue-400">Profile</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-grow p-6 space-y-10">
+    <section class="max-w-3xl mx-auto space-y-6">
+      <form class="flex flex-col sm:flex-row gap-3">
+        <input type="text" placeholder="Search posts..."
+          class="flex-grow bg-slate-800 border border-slate-700 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400" />
+        <select class="bg-slate-800 border border-slate-700 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option>Sort by latest</option>
+          <option>Sort by popular</option>
+        </select>
+      </form>
+
+      <form class="bg-slate-800 p-4 rounded-xl shadow border border-slate-700 space-y-3">
+        <textarea placeholder="What's on your mind?"
+          class="w-full bg-slate-700 border border-slate-600 rounded p-3 text-gray-100 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        <button type="submit"
+          class="bg-blue-500 text-white w-full py-2 rounded-lg hover:bg-blue-600 transition shadow font-medium">Post</button>
+      </form>
+    </section>
+
+    <section class="max-w-3xl mx-auto space-y-6">
+      <article class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-md">
+        <div class="flex items-center mb-3">
+          <img src="../assets/user1.webp" alt="Profile photo of user1" class="w-12 h-12 rounded-full mr-3 object-cover"/>
+          <h3 class="font-semibold">@user1</h3>
+        </div>
+        <p class="text-gray-300">Just posted my first update on SocialApp!</p>
+      </article>
+
+      <article class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-md">
+        <div class="flex items-center mb-3">
+          <img src="../assets/user2.webp" alt="Profile photo of user2" class="w-12 h-12 rounded-full mr-3 object-cover"/>
+          <h3 class="font-semibold">@user2</h3>
+        </div>
+        <p class="text-gray-300">Loving this new platform, it feels simple and creative.</p>
+      </article>
+
+      <article class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-md">
+        <div class="flex items-center mb-3">
+          <img src="../assets/user3.webp" alt="Profile photo of user3" class="w-12 h-12 rounded-full mr-3 object-cover"/>
+          <h3 class="font-semibold">@traveller</h3>
+        </div>
+        <p class="text-gray-300">Exploring new cities, cant wait to share more pictures!</p>
+      </article>
+
+      <article class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-md">
+        <div class="flex items-center mb-3">
+          <img src="../assets/user4.jpg" alt="Profile photo of user4" class="w-12 h-12 rounded-full mr-3 object-cover" />
+          <h3 class="font-semibold">@naturelover</h3>
+        </div>
+        <p class="text-gray-300">Nature walks make me feel alive </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="bg-slate-800 text-gray-300 text-center py-2 mt-auto fixed bottom-0 w-full">
+    <p class="text-sm">&copy; 2025 SocialApp</p>
+  </footer>
+</body>
+</html>
